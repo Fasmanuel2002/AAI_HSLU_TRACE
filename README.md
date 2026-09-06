@@ -1,8 +1,11 @@
 ### A PyTorch re-implementation of the [TRACE](https://arxiv.org/abs/2409.12972) paper, developed in collaboration with the university.
- 
- <p align="center">
- <img width="700" height="627" alt="image" src="https://github.com/user-attachments/assets/340938a8-5ae1-44e3-824c-cf1d6e68f679" />
- </p>
+<p align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/340938a8-5ae1-44e3-824c-cf1d6e68f679" 
+    alt="Project image"
+    width="350"
+  />
+</p>
 
 This research project re-implements the **Transformer-based User Representation from Attributed Clickstream Event Sequence (TRACE)** architecture using alternative datasets, as the original dataset provided in the paper is not publicly available. TRACE proposes a novel approach for learning rich user representations from live, multi-session clickstream data with sparse targets.
 
